@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+npm-debug.log*
+
+# Build Files
+dist/
+build/
+
+# IDE
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
